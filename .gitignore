@@ -1,0 +1,6 @@
+node_modules/
+.env
+hostel.db
+uploads/*
+!uploads/.gitkeep
+.DS_Store
